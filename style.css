@@ -1,0 +1,308 @@
+
+
+
+
+
+/* üst yer */
+
+/* üst yer */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ust-bar {
+    background-color: #ffffff;
+    height: 70px;
+    display: flex;
+    align-items: center;        
+    justify-content: space-between; 
+    padding: 0 10%;              
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%; 
+    position: relative; 
+    z-index: 9999;
+
+}
+
+/* Logo Bölümü (2YGRUP) - Gereksiz yönlendirmeler kaldırıldı */
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+    color: #000 !important;
+    text-decoration: none;
+    letter-spacing: -1px;
+
+}
+
+/* Menü Listesi - O meşhur margin: 28% temizlendi! */
+.ust-bar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px; /* Elemanlar arası boşluk */
+    padding: 0;
+    margin: 0; /* Tertemiz sıfırlandı */
+    position: relative;
+    right: 35%;
+}
+
+.ust-bar ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s;
+
+}
+
+.ust-bar ul li a:hover {
+    color: #000;
+}
+
+/* PC'de menü butonunu gizle */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #000;
+}
+
+/* ================= MOBİL AYARLAR ================= */
+@media (max-width: 768px) {
+    .ust-bar {
+        height: 70px;               
+        flex-direction: row;        
+        justify-content: space-between; 
+        align-items: center;
+        padding: 0 5%;
+    }
+
+    .menu-toggle {
+        display: block; /* Butonu sadece mobilde görünür yapıyoruz */
+        background: none;
+        border: none;
+        font-size: 28px;
+        cursor: pointer;
+        color: #000;
+    }
+
+    /* Menü linklerinin ilk başta gizli (dropdown) durması için */
+    .ust-bar .nav-links {
+        display: none !important;   
+        flex-direction: column;
+        position: absolute;
+        top: 70px; /* 0 yerine 70px yaptık ki beyaz barın altından başlasın, logoyu kapatmasın */
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        padding: 20px 0;
+        gap: 20px;
+        z-index: 9998;
+        margin: 0; /* Mobilde de margin sıfır */
+    }
+
+    /* JavaScript tetiklendiğinde menünün açılmasını sağlayan sınıf */
+    .ust-bar .nav-links.aktif {
+        display: flex !important;   
+    }
+
+    .ust-bar .nav-links li {
+        text-align: center;
+        width: 100%;
+    }
+}
+
+        
+
+        
+        
+
+
+button{
+    
+    color:#0F4D0F;
+    text-decoration: none;
+    background-color: green;
+      border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100px;
+  height: 45px;
+  transition: 0.3s;
+
+
+
+
+
+}
+
+button:hover{
+color:lightgreen;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  width: 100px;
+  height: 45px;
+  transition: 0.3s;
+}
+
+
+
+/* orta siyah div kutu  */
+
+
+.koyu-alan {
+    display: flex;
+    position: absolute;
+    /* Görseldeki o profesyonel siyah/füme tonu */
+    background-color: #1a1a1a; 
+width: 100%;
+height:40%;
+top:7%;
+    right: 0px;
+    background: linear-gradient(to bottom, #1a1a1a 85%, #808080 90%);
+
+    
+    /* Üstten ve alttan 120px boşluk vererek o büyük boyutu sağlıyoruz */
+    padding: 120px 20px;       
+    
+    text-align: center;       /* Tüm içeriği yatayda ortalar */
+    color: white;             /* Tüm yazıları beyaz yapar */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.koyu-alan p {
+position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); /* Yazıyı kendi boyutu kadar geri çekerek milimetrik ortalar */
+  text-align: center;
+
+      font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif', Arial, sans-serif;
+}
+
+    
+
+
+
+
+.koyu-alan h1 {
+    font-size: 50px;          /* Başlığı oldukça büyük yaptık */
+    font-weight: 800;         /* Extra kalın font */
+    max-width: 800px;         /* Yazı çok uzunsa sağa sola yapışmasın */
+    margin: 0 auto;           /* Başlığı ortalar */
+
+    
+}
+
+
+
+
+.reklam-alani {
+  display: flex !important;    /* Flex yapısını kesinleştiriyoruz */
+  justify-content: center;     /* Yatayda tam ortalama */
+  align-items: center;         /* Dikeyde tam ortalama */
+  gap: 25px;
+  
+  /* Buradaki padding değerleri siyah alanın üstünde ve altında boşluk bırakır */
+  padding: 20% 20px;          
+    /* Siyah arka plan */
+    
+  width: 100%;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+
+}
+
+/* Tekil Kart Tasarımı */
+.reklam-karti {
+  background: linear-gradient(145deg, #2a2a2a, #222222);
+  border: 1px solid #333;
+  border-radius: 12px;
+  width: 320px;
+  
+  /* YENİ EKLENENLER: */
+  height: 240px;             /* Tüm kartları bu yükseklikte eşitler (Değeri tasarıma göre değiştirebilirsiniz) */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* İçerik ve butonu kartın içine dengeli dağıtır */
+  
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+  box-sizing: border-box;    /* Padding'in yüksekliği bozmasını engeller */
+}
+
+/* Kartların Üzerine Gelindiğinde (Hover) "Aymalı" Efekt */
+.reklam-karti:hover {
+  transform: translateY(-10px); /* Yukarı doğru hafifçe kayma efekti */
+  border-color: #ffffff; /* Sitenizin beyaz vurgusuyla uyumlu sınır */
+  box-shadow: 0 15px 30px rgba(255,255,255,0.1);
+}
+
+/* Kart İçeriği */
+.kart-icerik h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 5px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.kart-icerik p {
+  color: #b3b3b3;
+  font-size: 24px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Kartın İçindeki Buton */
+.kart-buton {
+  display: inline-block;
+  padding: 15px 20px;
+  margin-top: 10px;
+  background-color: #ffffff;
+  color: #111111;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.kart-buton:hover {
+  background-color: #dddddd;
+}
+
+/* Mobil Ekranlar İçin Uyumluluk */
+@media (max-width: 768px) {
+  .reklam-karti {
+    width: 100%; /* Mobilde kartlar tam genişlik kaplar */
+  }
+}
+
+/* İmleç Gölgesi Tasarımı */
+.imlec-golge {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;         /* Işığın genişliği (isteğe göre büyütebilirsiniz) */
+    height: 250px;        /* Işığın yüksekliği */
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.185) 0%, rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none; /* Üzerine tıklanamasın, altındaki butonları engellemesin */
+    transform: translate(-50%, -50%); /* Işığın tam merkezini imlece hizalar */
+    z-index: 1;           /* Siyah arka planın üstünde, ama yazıların/butonların ALTINDA dursun */
+    transition: transform 0.05s linear; /* Hafif, akıcı bir takip yumuşatması */
+}
+
+
+
